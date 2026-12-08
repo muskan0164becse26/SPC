@@ -1,0 +1,31 @@
+Experiment No. 26
+========================================
+
+Aim:
+Implement a structure for student details. Store multiple students in an array and display their information.
+
+Concept Used:
+Structures and array of structures in C:
+
+Concepts:
+struct definition, array of structures, and accessing members with the dot (.) operator.
+
+What we do:
+A structure Student holds the roll number, name and marks. An array of 3 students is initialised, and a loop displays each student's details using the dot (.) operator.
+
+Files:
+experiment_26.c  - the C program (source code)
+experiment_26.txt - this file (aim and details)
+
+How to compile and run (GCC):
+gcc experiment_26.c -o experiment_26
+./experiment_26
+
+Sample output:
+Roll	Name	Marks
+1	Muskan	88.50
+2	Diya	91.00
+3	Arsh	96.50
+
+Name: Muskan | Roll No.: 2610990164 | Group: G9 | BE (CSE), Chitkara University
+Subject: Structured Programming Concepts (26CSE0105)

@@ -1,0 +1,31 @@
+Experiment No. 14
+========================================
+
+Aim:
+Implement a program to generate the Fibonacci series.
+
+Concept Used:
+Generating Fibonacci sequence iteratively:
+
+Concepts:
+Loop iteration and updating previous two terms to compute the next term.
+
+What we do:
+The user enters the number of terms. The loop prints the current term t1 and then updates the two previous terms (next = t1 + t2; t1 = t2; t2 = next) to produce the Fibonacci series 0 1 1 2 3 5 8 ...
+
+Files:
+experiment_14.c  - the C program (source code)
+experiment_14.txt - this file (aim and details)
+
+How to compile and run (GCC):
+gcc experiment_14.c -o experiment_14
+./experiment_14
+
+Sample input used:
+10
+
+Sample output:
+Enter number of terms: Fibonacci Series: 0 1 1 2 3 5 8 13 21 34 
+
+Name: Muskan | Roll No.: 2610990164 | Group: G9 | BE (CSE), Chitkara University
+Subject: Structured Programming Concepts (26CSE0105)

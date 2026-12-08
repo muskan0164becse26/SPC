@@ -1,0 +1,33 @@
+Experiment No. 17
+========================================
+
+Aim:
+Write the program to print the number grid pattern using nested loops.
+
+Concept Used:
+Nested loops with dynamic inner bounds and arithmetic products:
+
+Concepts:
+Nested for loops, row-wise multiples (i * j), and formatted spacing.
+
+What we do:
+Nested loops print a multiplication grid. Row i prints the multiples i*1 up to i*i, for rows 1 to 6.
+
+Files:
+experiment_17.c  - the C program (source code)
+experiment_17.txt - this file (aim and details)
+
+How to compile and run (GCC):
+gcc experiment_17.c -o experiment_17
+./experiment_17
+
+Sample output:
+1 
+2 4 
+3 6 9 
+4 8 12 16 
+5 10 15 20 25 
+6 12 18 24 30 36 
+
+Name: Muskan | Roll No.: 2610990164 | Group: G9 | BE (CSE), Chitkara University
+Subject: Structured Programming Concepts (26CSE0105)

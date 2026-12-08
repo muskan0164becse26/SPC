@@ -1,0 +1,32 @@
+Experiment No. 15
+========================================
+
+Aim:
+Write the following programs using switch case statement: (i) To check that an input alphabet is vowel or consonant (ii) To check whether a number is positive, negative or zero.
+
+Concept Used:
+Multi-branch selection using switch-case:
+
+Concepts:
+switch-case fall-through for vowels, tolower(), and relational sign checks.
+
+What we do:
+Using switch-case: (i) the entered alphabet is converted with tolower() and matched against the case labels a, e, i, o and u, so it is a vowel, otherwise it is a consonant; (ii) the sign of a number is found by switching on the result of the comparisons (num > 0) and (num < 0), and any other case means zero.
+
+Files:
+experiment_15.c  - the C program (source code)
+experiment_15.txt - this file (aim and details)
+
+How to compile and run (GCC):
+gcc experiment_15.c -o experiment_15
+./experiment_15
+
+Sample input used:
+e | -5
+
+Sample output:
+Enter an alphabet: e is a Vowel.
+Enter a number: -5 is Negative.
+
+Name: Muskan | Roll No.: 2610990164 | Group: G9 | BE (CSE), Chitkara University
+Subject: Structured Programming Concepts (26CSE0105)

@@ -1,0 +1,32 @@
+Experiment No. 30
+========================================
+
+Aim:
+Write a menu driven program to show the use of in-built string functions like strlen, strcat, strcpy, strcmp, strrev etc.
+
+Concept Used:
+String handling functions and menu-driven programs:
+
+Concepts:
+string.h functions (strlen, strcpy, strcat, strcmp), string reversal, and switch-case menu.
+
+What we do:
+A menu-driven program that uses the string.h functions on two strings: strlen (length), strcpy (copy), strcat (join), strcmp (compare) and a user-defined reverse function (strrev is not available in standard C). The user's menu choice is handled with switch-case.
+
+Files:
+experiment_30.c  - the C program (source code)
+experiment_30.txt - this file (aim and details)
+
+How to compile and run (GCC):
+gcc experiment_30.c -o experiment_30
+./experiment_30
+
+Sample input used:
+5
+
+Sample output:
+1. strlen 2. strcpy 3. strcat 4. strcmp 5. strrev
+Enter choice: Reversed string = araktihC
+
+Name: Muskan | Roll No.: 2610990164 | Group: G9 | BE (CSE), Chitkara University
+Subject: Structured Programming Concepts (26CSE0105)

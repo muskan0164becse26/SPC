@@ -1,0 +1,31 @@
+Experiment No. 8
+========================================
+
+Aim:
+Write a program using ternary operator to find the maximum of three numbers. Perform type casting between int, float, and char types.
+
+Concept Used:
+Conditional operator and explicit/implicit type casting:
+
+Concepts:
+Ternary operator (?:) and type casting among int, float, and char.
+
+What we do:
+We find the largest of three numbers with nested ternary operators (?:) without any if statement. We also perform type casting: int to char (66 becomes B), float to int (19.75 becomes 19) and int to float (66 becomes 66.00).
+
+Files:
+experiment_8.c  - the C program (source code)
+experiment_8.txt - this file (aim and details)
+
+How to compile and run (GCC):
+gcc experiment_8.c -o experiment_8
+./experiment_8
+
+Sample output:
+Maximum of 25, 68, 41 is: 68
+int 66 cast to char : B
+float 19.75 cast to int : 19
+int 66 cast to float : 66.00
+
+Name: Muskan | Roll No.: 2610990164 | Group: G9 | BE (CSE), Chitkara University
+Subject: Structured Programming Concepts (26CSE0105)

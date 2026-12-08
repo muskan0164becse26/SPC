@@ -1,0 +1,31 @@
+Experiment No. 9
+========================================
+
+Aim:
+Write a program to evaluate each of the following equations: (i) V = u + at, (ii) S = ut + 1/2at^2, (iii) T = 2*a + sqrt(b) + 9c, (iv) H = sqrt(b^2 + p^2).
+
+Concept Used:
+Evaluating mathematical expressions in C:
+
+Concepts:
+Operator precedence, floating-point arithmetic, and sqrt() function from math.h.
+
+What we do:
+The program evaluates four formulae with double variables: V = u + at, S = ut + 1/2 at^2, T = 2a + sqrt(b) + 9c and H = sqrt(b^2 + p^2). It uses sqrt() from math.h and follows operator precedence. Compile with -lm on Linux.
+
+Files:
+experiment_9.c  - the C program (source code)
+experiment_9.txt - this file (aim and details)
+
+How to compile and run (GCC):
+gcc experiment_9.c -o experiment_9 -lm
+./experiment_9
+
+Sample output:
+(i) V = 18.00
+(ii) S = 56.00
+(iii) T = 25.00
+(iv) H = 15.00
+
+Name: Muskan | Roll No.: 2610990164 | Group: G9 | BE (CSE), Chitkara University
+Subject: Structured Programming Concepts (26CSE0105)

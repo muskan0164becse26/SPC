@@ -1,0 +1,31 @@
+Experiment No. 18
+========================================
+
+Aim:
+Write programs for: (a) printing first 10 Fibonacci numbers, (b) sum of even numbers till N, (c) use break/continue/goto in a loop.
+
+Concept Used:
+Looping with sequence generation, conditional sums, and jump statements:
+
+Concepts:
+Fibonacci series, even number summation, and break, continue, and goto statements.
+
+What we do:
+(a) A loop prints the first 10 Fibonacci numbers. (b) A loop with step 2 adds the even numbers up to N = 10. (c) A loop uses continue to skip the value 2 and goto to jump out to a label when i reaches 5.
+
+Files:
+experiment_18.c  - the C program (source code)
+experiment_18.txt - this file (aim and details)
+
+How to compile and run (GCC):
+gcc experiment_18.c -o experiment_18
+./experiment_18
+
+Sample output:
+(a) First 10 Fibonacci numbers: 0 1 1 2 3 5 8 13 21 34 
+(b) Sum of even numbers till 10 = 30
+(c) Using continue (skip 2) and goto (stop at 5): 1 3 4 
+Stopped using goto.
+
+Name: Muskan | Roll No.: 2610990164 | Group: G9 | BE (CSE), Chitkara University
+Subject: Structured Programming Concepts (26CSE0105)

@@ -1,0 +1,30 @@
+Experiment No. 24
+========================================
+
+Aim:
+Create a program to Multiply Two Matrices Using Multi-Dimensional Arrays
+
+Concept Used:
+Matrix multiplication using 2D arrays:
+
+Concepts:
+Triple nested loops and row-by-column dot product calculation.
+
+What we do:
+Two matrices (2 x 3 and 3 x 2) are multiplied using three nested loops. Each result element C[i][j] is the sum of A[i][k] * B[k][j]. The 2 x 2 product matrix is printed.
+
+Files:
+experiment_24.c  - the C program (source code)
+experiment_24.txt - this file (aim and details)
+
+How to compile and run (GCC):
+gcc experiment_24.c -o experiment_24
+./experiment_24
+
+Sample output:
+Product Matrix:
+58 64 
+139 154 
+
+Name: Muskan | Roll No.: 2610990164 | Group: G9 | BE (CSE), Chitkara University
+Subject: Structured Programming Concepts (26CSE0105)

@@ -1,0 +1,29 @@
+Experiment No. 3
+========================================
+
+Aim:
+Write a program using macros and preprocessor directives. Use #define to create constants and include stdio.h. Demonstrate the effect of comments in your code.
+
+Concept Used:
+C preprocessor directives and comment handling:
+
+Concepts:
+#include, #define symbolic constants and macros, and how comments are removed before compilation.
+
+What we do:
+We use the preprocessor. #include brings in stdio.h, #define PI creates a symbolic constant, and #define SQUARE(x) creates a macro that is expanded before compilation. The program prints the value of PI and the square of r = 4. Comments are removed by the preprocessor and do not affect the program.
+
+Files:
+experiment_3.c  - the C program (source code)
+experiment_3.txt - this file (aim and details)
+
+How to compile and run (GCC):
+gcc experiment_3.c -o experiment_3
+./experiment_3
+
+Sample output:
+PI = 3.14159
+Square of 4 = 16
+
+Name: Muskan | Roll No.: 2610990164 | Group: G9 | BE (CSE), Chitkara University
+Subject: Structured Programming Concepts (26CSE0105)

@@ -1,0 +1,28 @@
+Experiment No. 27
+========================================
+
+Aim:
+Create a program to add two distances in inch & feet using the concept of structures.
+
+Concept Used:
+Adding compound measurements using structures:
+
+Concepts:
+struct members (feet, inch) and converting every 12 inches into 1 foot.
+
+What we do:
+A structure Distance holds feet and inches. Two distances are added member by member, and a while loop converts every 12 inches into 1 extra foot. The total distance is printed.
+
+Files:
+experiment_27.c  - the C program (source code)
+experiment_27.txt - this file (aim and details)
+
+How to compile and run (GCC):
+gcc experiment_27.c -o experiment_27
+./experiment_27
+
+Sample output:
+Total Distance = 10 feet 4.0 inches
+
+Name: Muskan | Roll No.: 2610990164 | Group: G9 | BE (CSE), Chitkara University
+Subject: Structured Programming Concepts (26CSE0105)

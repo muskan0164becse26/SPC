@@ -1,0 +1,38 @@
+Experiment No. 4
+========================================
+
+Aim:
+Write a C program to take user input of name, age, and marks in three subjects. Print the details in a formatted way.
+
+Concept Used:
+Formatted console input and output in C:
+
+Concepts:
+scanf(), printf(), character arrays for strings, format specifiers (%s, %d, %.2f), and address-of operator (&).
+
+What we do:
+The program reads a student's name, age and marks in three subjects with scanf(), adds the marks to get the total, and prints all the details in a neat formatted layout. The name is stored in a character array, so it is read without & and the other values are read with &.
+
+Files:
+experiment_4.c  - the C program (source code)
+experiment_4.txt - this file (aim and details)
+
+How to compile and run (GCC):
+gcc experiment_4.c -o experiment_4
+./experiment_4
+
+Sample input used:
+Muskan | 18 | 80 85 90
+
+Sample output:
+Enter Name: Enter Age: Enter Marks in 3 Subjects: 
+--- Formatted Student Details ---
+Name       : Muskan
+Age      : 18
+Subject 1 : 80.00
+Subject 2 : 85.00
+Subject 3 : 90.00
+Total Marks: 255.00
+
+Name: Muskan | Roll No.: 2610990164 | Group: G9 | BE (CSE), Chitkara University
+Subject: Structured Programming Concepts (26CSE0105)

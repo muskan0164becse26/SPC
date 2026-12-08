@@ -1,0 +1,32 @@
+Experiment No. 13
+========================================
+
+Aim:
+Create a program to count the digits in a number and then print the reverse of the number also.
+
+Concept Used:
+Counting and reversing digits of an integer:
+
+Concepts:
+while loop, modulo (%) and division (/), digit counter, and reverse accumulation.
+
+What we do:
+The user enters an integer. A while loop takes the last digit with % 10, builds the reversed number (rev = rev * 10 + digit), removes the digit with / 10 and counts it. The program prints the number of digits and the reversed number.
+
+Files:
+experiment_13.c  - the C program (source code)
+experiment_13.txt - this file (aim and details)
+
+How to compile and run (GCC):
+gcc experiment_13.c -o experiment_13
+./experiment_13
+
+Sample input used:
+12345
+
+Sample output:
+Enter an integer: Total digits : 5
+Reverse : 54321
+
+Name: Muskan | Roll No.: 2610990164 | Group: G9 | BE (CSE), Chitkara University
+Subject: Structured Programming Concepts (26CSE0105)

@@ -1,0 +1,28 @@
+Experiment No. 2
+========================================
+
+Aim:
+Write a simple C program to print "Hello, C!" on the screen. Include comments, experiment with main() function and basic syntax. Compile and run the program.
+
+Concept Used:
+Basic structure of a C program and syntax rules:
+
+Concepts:
+main() function, printf() output function, single-line (//) and multi-line (/* ... */) comments, semicolons, and escape sequences.
+
+What we do:
+We write the basic structure of a C program: the #include line for stdio.h, the main() function, printf() to print Hello, C! with a newline escape sequence, and return 0 to end the program. The experiment also shows single-line (//) and multi-line (/* */) comments and the need for semicolons.
+
+Files:
+experiment_2.c  - the C program (source code)
+experiment_2.txt - this file (aim and details)
+
+How to compile and run (GCC):
+gcc experiment_2.c -o experiment_2
+./experiment_2
+
+Sample output:
+Hello, C!
+
+Name: Muskan | Roll No.: 2610990164 | Group: G9 | BE (CSE), Chitkara University
+Subject: Structured Programming Concepts (26CSE0105)

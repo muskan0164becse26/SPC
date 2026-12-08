@@ -1,0 +1,28 @@
+Experiment No. 23
+========================================
+
+Aim:
+Practice while an array of integers is given, find all duplicates in the array.
+
+Concept Used:
+Finding duplicate elements in an integer array:
+
+Concepts:
+Nested loops for comparing array elements and marking already printed duplicates.
+
+What we do:
+An integer array is given. For each element the program compares it with all later elements using nested loops. Duplicates are marked in the printed[] array so that each repeated value is displayed only once.
+
+Files:
+experiment_23.c  - the C program (source code)
+experiment_23.txt - this file (aim and details)
+
+How to compile and run (GCC):
+gcc experiment_23.c -o experiment_23
+./experiment_23
+
+Sample output:
+Duplicate elements: 3 5 
+
+Name: Muskan | Roll No.: 2610990164 | Group: G9 | BE (CSE), Chitkara University
+Subject: Structured Programming Concepts (26CSE0105)

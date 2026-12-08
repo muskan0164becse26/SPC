@@ -1,0 +1,33 @@
+Experiment No. 7
+========================================
+
+Aim:
+Implement a program to perform arithmetic, relational, logical, assignment, increment/decrement, and bitwise operations. Display results clearly.
+
+Concept Used:
+Operators and expression evaluation in C:
+
+Concepts:
+Arithmetic (+, -, *, /, %), relational (>, <, ==, !=), logical (&&, ||, !), assignment (+=), increment/decrement (++, --), and bitwise (&, |, ^, <<, >>).
+
+What we do:
+The program applies all the operator groups to a = 12 and b = 5: arithmetic (+ - * / %), relational (> == !=), logical (&& !), assignment (+=), increment and decrement (++ --) and bitwise (& | ^ << >>). Every result is printed with a label. Note: the increment/decrement line uses a and b more than once in one printf, so the value shown for 'now b' can vary between compilers.
+
+Files:
+experiment_7.c  - the C program (source code)
+experiment_7.txt - this file (aim and details)
+
+How to compile and run (GCC):
+gcc experiment_7.c -o experiment_7
+./experiment_7
+
+Sample output:
+Arithmetic : + = 17, - = 7, * = 60, / = 2, % = 2
+Relational : a > b = 1, a == b = 0, a != b = 1
+Logical : (a > 5 && b < 10) = 1, !(a == b) = 1
+Assignment : c += b -> 17
+Inc/Dec : ++a = 13, b-- = 5 (now b = 4)
+Bitwise : a & b = 4, a | b = 13, a ^ b = 9, a << 1 = 26, a >> 1 = 6
+
+Name: Muskan | Roll No.: 2610990164 | Group: G9 | BE (CSE), Chitkara University
+Subject: Structured Programming Concepts (26CSE0105)

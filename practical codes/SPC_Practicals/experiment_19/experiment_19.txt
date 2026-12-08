@@ -1,0 +1,31 @@
+Experiment No. 19
+========================================
+
+Aim:
+Write a program to Display Prime Numbers Between Intervals Using Function.
+
+Concept Used:
+Modular programming with user-defined functions:
+
+Concepts:
+Function declaration and definition, return values, and prime number checking.
+
+What we do:
+The user enters a lower and an upper limit. The user-defined function isPrime() returns 1 for a prime and 0 otherwise. main() calls it for every number in the interval and prints the primes.
+
+Files:
+experiment_19.c  - the C program (source code)
+experiment_19.txt - this file (aim and details)
+
+How to compile and run (GCC):
+gcc experiment_19.c -o experiment_19
+./experiment_19
+
+Sample input used:
+10 50
+
+Sample output:
+Enter lower and upper intervals: Prime numbers between 10 and 50: 11 13 17 19 23 29 31 37 41 43 47 
+
+Name: Muskan | Roll No.: 2610990164 | Group: G9 | BE (CSE), Chitkara University
+Subject: Structured Programming Concepts (26CSE0105)

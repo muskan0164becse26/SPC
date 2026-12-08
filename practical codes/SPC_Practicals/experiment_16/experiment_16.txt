@@ -1,0 +1,32 @@
+Experiment No. 16
+========================================
+
+Aim:
+Write a program to print standard pyramid/star patterns using nested loops.
+
+Concept Used:
+Nested loops for pattern printing:
+
+Concepts:
+Outer loop for rows, inner loop for columns/spaces, and newline formatting.
+
+What we do:
+Nested loops print a right-angled star pyramid. The outer loop selects the row and the inner loop prints that many stars, and a newline is printed after each row.
+
+Files:
+experiment_16.c  - the C program (source code)
+experiment_16.txt - this file (aim and details)
+
+How to compile and run (GCC):
+gcc experiment_16.c -o experiment_16
+./experiment_16
+
+Sample output:
+* 
+* * 
+* * * 
+* * * * 
+* * * * * 
+
+Name: Muskan | Roll No.: 2610990164 | Group: G9 | BE (CSE), Chitkara University
+Subject: Structured Programming Concepts (26CSE0105)

@@ -1,0 +1,31 @@
+Experiment No. 11
+========================================
+
+Aim:
+Create a program using while loop to print the sum of first n natural numbers.
+
+Concept Used:
+Iterative execution with while loop:
+
+Concepts:
+while loop condition, loop counter update, and running sum accumulation.
+
+What we do:
+The user enters n. A while loop runs from i = 1 to n and adds each i to sum. The program prints the sum of the first n natural numbers.
+
+Files:
+experiment_11.c  - the C program (source code)
+experiment_11.txt - this file (aim and details)
+
+How to compile and run (GCC):
+gcc experiment_11.c -o experiment_11
+./experiment_11
+
+Sample input used:
+10
+
+Sample output:
+Enter n: Sum of first 10 natural numbers = 55
+
+Name: Muskan | Roll No.: 2610990164 | Group: G9 | BE (CSE), Chitkara University
+Subject: Structured Programming Concepts (26CSE0105)

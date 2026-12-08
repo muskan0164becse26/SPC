@@ -1,0 +1,30 @@
+Experiment No. 20
+========================================
+
+Aim:
+Write user-defined functions for (a) calculating factorial, (b) checking prime number, and (c) swapping two numbers.
+
+Concept Used:
+User-defined functions, parameters, and pointer swapping:
+
+Concepts:
+Pass by value vs. pass by reference using pointers, factorial, and prime check.
+
+What we do:
+We write three user-defined functions: factorial() uses a loop, isPrime() checks divisibility up to the square root, and swap() exchanges two numbers using pointers (pass by reference). main() calls each one and prints the results.
+
+Files:
+experiment_20.c  - the C program (source code)
+experiment_20.txt - this file (aim and details)
+
+How to compile and run (GCC):
+gcc experiment_20.c -o experiment_20
+./experiment_20
+
+Sample output:
+(a) Factorial of 5 = 120
+(b) 5 is Prime
+(c) After swap: a = 20, b = 10
+
+Name: Muskan | Roll No.: 2610990164 | Group: G9 | BE (CSE), Chitkara University
+Subject: Structured Programming Concepts (26CSE0105)

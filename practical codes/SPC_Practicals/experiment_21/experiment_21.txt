@@ -1,0 +1,32 @@
+Experiment No. 21
+========================================
+
+Aim:
+Experiment with auto, static, register, and extern variables.
+
+Concept Used:
+Storage classes in C:
+
+Concepts:
+auto, static, register, and extern storage classes, lifetime, and scope.
+
+What we do:
+We compare the four storage classes: auto (default local variable), register (request to keep the variable in a CPU register), extern (refers to a global variable defined elsewhere) and static (keeps its value between function calls, so sCount becomes 1 and then 2).
+
+Files:
+experiment_21.c  - the C program (source code)
+experiment_21.txt - this file (aim and details)
+
+How to compile and run (GCC):
+gcc experiment_21.c -o experiment_21
+./experiment_21
+
+Sample output:
+auto variable = 10
+register variable = 25
+extern variable = 100
+static sCount = 1
+static sCount = 2
+
+Name: Muskan | Roll No.: 2610990164 | Group: G9 | BE (CSE), Chitkara University
+Subject: Structured Programming Concepts (26CSE0105)

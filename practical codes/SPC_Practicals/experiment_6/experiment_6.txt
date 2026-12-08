@@ -1,0 +1,36 @@
+Experiment No. 6
+========================================
+
+Aim:
+Write a program to demonstrate different data types and type modifiers. Print sizes using sizeof() and perform sample arithmetic operations.
+
+Concept Used:
+Data types, type modifiers, and memory size inspection:
+
+Concepts:
+short, long, signed, unsigned modifiers, sizeof() operator, and basic arithmetic operations.
+
+What we do:
+We declare variables of different data types (short, int, long, unsigned, float, double, char) and use sizeof() to print how many bytes each one takes in memory. The program also performs a sample arithmetic operation to show how values of different types combine. Sizes depend on the compiler and system.
+
+Files:
+experiment_6.c  - the C program (source code)
+experiment_6.txt - this file (aim and details)
+
+How to compile and run (GCC):
+gcc experiment_6.c -o experiment_6
+./experiment_6
+
+Sample output:
+Size of char       : 1 byte
+Size of short int : 2 bytes
+Size of int      : 4 bytes
+Size of long int : 8 bytes
+Size of unsigned int : 4 bytes
+Size of float     : 4 bytes
+Size of double       : 8 bytes
+
+Sample Arithmetic: i + s = 215, d * 2 = 91.50
+
+Name: Muskan | Roll No.: 2610990164 | Group: G9 | BE (CSE), Chitkara University
+Subject: Structured Programming Concepts (26CSE0105)

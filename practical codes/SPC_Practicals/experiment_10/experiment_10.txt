@@ -1,0 +1,32 @@
+Experiment No. 10
+========================================
+
+Aim:
+Create a program that calculates grades based on marks using if-else and else-if ladder. Implement a switch-case for displaying grade remarks.
+
+Concept Used:
+Decision-making constructs in C:
+
+Concepts:
+if-else, else-if ladder, and switch-case statement with break.
+
+What we do:
+The user enters marks from 0 to 100. An else-if ladder converts the marks to a grade (A, B, C, D or F) and a switch-case on the grade prints the remark (Outstanding, Very Good, Good, Passed, Failed).
+
+Files:
+experiment_10.c  - the C program (source code)
+experiment_10.txt - this file (aim and details)
+
+How to compile and run (GCC):
+gcc experiment_10.c -o experiment_10
+./experiment_10
+
+Sample input used:
+82
+
+Sample output:
+Enter marks (0-100): Grade: B
+Remark: Very Good
+
+Name: Muskan | Roll No.: 2610990164 | Group: G9 | BE (CSE), Chitkara University
+Subject: Structured Programming Concepts (26CSE0105)

@@ -1,0 +1,32 @@
+Experiment No. 22
+========================================
+
+Aim:
+Create a program to store marks of students in an array, calculate total, average, and find highest/lowest marks. Also implement a 2D array for matrix addition.
+
+Concept Used:
+One-dimensional and two-dimensional arrays:
+
+Concepts:
+Array traversal, total, average, min/max, and 2D matrix addition.
+
+What we do:
+A one-dimensional array stores the marks of 5 students and a loop finds the total, average, highest and lowest marks. Then two 2 x 2 arrays are added element by element using nested loops and the sum matrix is printed.
+
+Files:
+experiment_22.c  - the C program (source code)
+experiment_22.txt - this file (aim and details)
+
+How to compile and run (GCC):
+gcc experiment_22.c -o experiment_22
+./experiment_22
+
+Sample output:
+Total = 402, Average = 80.40, Highest = 92, Lowest = 67
+
+Matrix Addition:
+6 8 
+10 12 
+
+Name: Muskan | Roll No.: 2610990164 | Group: G9 | BE (CSE), Chitkara University
+Subject: Structured Programming Concepts (26CSE0105)

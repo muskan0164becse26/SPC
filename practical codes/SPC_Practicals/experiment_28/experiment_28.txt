@@ -1,0 +1,28 @@
+Experiment No. 28
+========================================
+
+Aim:
+Create a program to add two complex numbers using the concept of structures in C.
+
+Concept Used:
+Complex number arithmetic using structures:
+
+Concepts:
+struct with real and imaginary parts and passing/returning structures.
+
+What we do:
+A structure Complex holds the real and imaginary parts. The function addComplex() takes two structures, adds the matching parts and returns a new structure. main() prints the sum in the form a + bi.
+
+Files:
+experiment_28.c  - the C program (source code)
+experiment_28.txt - this file (aim and details)
+
+How to compile and run (GCC):
+gcc experiment_28.c -o experiment_28
+./experiment_28
+
+Sample output:
+Sum = 5.0 + 6.5i
+
+Name: Muskan | Roll No.: 2610990164 | Group: G9 | BE (CSE), Chitkara University
+Subject: Structured Programming Concepts (26CSE0105)

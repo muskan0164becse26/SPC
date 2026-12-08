@@ -1,0 +1,35 @@
+Experiment No. 1
+========================================
+
+Aim:
+Install C compiler (GCC/Code::Blocks), set up IDE, compile and run the first "Hello, World!" program.
+
+Concept Used:
+Installing C compiler and setting up IDE:
+
+Concepts:
+Compiler installation, IDE setup, writing and running a simple C program.
+
+What we do:
+We install the Code::Blocks IDE with the MinGW (GCC) compiler, set GNU GCC as the default compiler, create a new Console Application project in C, type the Hello World program in main.c, and build and run it with the green Run button. The program prints Hello, World! on the console.
+
+Steps followed
+1. Download Code::Blocks (with MinGW included, e.g. codeblocks-20.03mingw-setup.exe) from codeblocks.org and run the installer with the default settings.
+2. Open Code::Blocks. Go to Settings -> Compiler, select GNU GCC Compiler and click Set as Default.
+3. Go to File -> New -> Project, select Console Application and click Go. Select C as the language, enter a project title (for example HelloWorld), choose a location and click Finish.
+4. Expand Sources in the Project pane, double-click main.c and type the program.
+5. Click the Run button (green arrow). Hello, World! is printed in the console window.
+
+Files:
+experiment_1.c  - the C program (source code)
+experiment_1.txt - this file (aim and details)
+
+How to compile and run (GCC):
+gcc experiment_1.c -o experiment_1
+./experiment_1
+
+Sample output:
+Hello, World!
+
+Name: Muskan | Roll No.: 2610990164 | Group: G9 | BE (CSE), Chitkara University
+Subject: Structured Programming Concepts (26CSE0105)

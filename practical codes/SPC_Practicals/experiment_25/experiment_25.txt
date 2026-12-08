@@ -1,0 +1,31 @@
+Experiment No. 25
+========================================
+
+Aim:
+Use array concept to find transpose of a Matrix
+
+Concept Used:
+Matrix transpose using 2D arrays:
+
+Concepts:
+Swapping row and column indices (transpose[j][i] = matrix[i][j]).
+
+What we do:
+The program stores a 2 x 3 matrix and builds its transpose by copying trans[j][i] = mat[i][j], so rows become columns. The 3 x 2 transpose is printed.
+
+Files:
+experiment_25.c  - the C program (source code)
+experiment_25.txt - this file (aim and details)
+
+How to compile and run (GCC):
+gcc experiment_25.c -o experiment_25
+./experiment_25
+
+Sample output:
+Transpose Matrix:
+1 4 
+2 5 
+3 6 
+
+Name: Muskan | Roll No.: 2610990164 | Group: G9 | BE (CSE), Chitkara University
+Subject: Structured Programming Concepts (26CSE0105)

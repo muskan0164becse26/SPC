@@ -1,0 +1,32 @@
+Experiment No. 29
+========================================
+
+Aim:
+Implement in C to store the information of five employees using both concepts i.e. array of structure and array within structure.
+
+Concept Used:
+Combining array of structures and array within structure:
+
+Concepts:
+Array of 5 employee structures containing name and salary arrays.
+
+What we do:
+A structure Employee contains an id, a name array and a salary array (array within a structure). Five employees are stored in an array of structures. The program calculates and prints each employee's average salary.
+
+Files:
+experiment_29.c  - the C program (source code)
+experiment_29.txt - this file (aim and details)
+
+How to compile and run (GCC):
+gcc experiment_29.c -o experiment_29
+./experiment_29
+
+Sample output:
+ID: 1 | Name: Rohan   | Avg Salary: 41000.00
+ID: 2 | Name: Simran  | Avg Salary: 45333.33
+ID: 3 | Name: Vikram  | Avg Salary: 38833.33
+ID: 4 | Name: Neha    | Avg Salary: 51000.00
+ID: 5 | Name: Aman    | Avg Salary: 42500.00
+
+Name: Muskan | Roll No.: 2610990164 | Group: G9 | BE (CSE), Chitkara University
+Subject: Structured Programming Concepts (26CSE0105)
